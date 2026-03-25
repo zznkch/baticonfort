@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BATICONFORT</title>
+  <meta name="description" content="Découvrez les réalisations de BATICONFORT : plafonds, enduits, décorations et rénovations complètes à Morsbach et en Moselle. Galerie photos et vidéos.">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    /* Espacement léger mais visible entre chaque carrousel */
+    .carrousel {
+      margin-bottom: 2rem; /* espace confortable entre les carrousels */
+    }
+    
+    /* Pour éviter un trop grand espace après le dernier carrousel d'une catégorie */
+    .portfolio-category .carrousel:last-of-type {
+      margin-bottom: 0;
+    }
+    
+    /* Ajustement sur mobile pour un espacement encore plus doux */
+    @media (max-width: 768px) {
+      .carrousel {
+        margin-bottom: 1.5rem;
+      }
+    }
+    
+    /* Maintien de l'harmonie avec les sous-catégories déjà espacées */
+    .portfolio-subcategory {
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Navigation principale">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.jpg" alt="Logo BATICONFORT" width="60" height="60" loading="eager" onerror="this.style.display='none'">
+      </a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Accueil</a></li>
+        <li><a href="services.html" class="nav-link"><i class="fas fa-tools"></i> Services</a></li>
+        <li><a href="realisations.html" class="nav-link active"><i class="fas fa-images"></i> Réalisations</a></li>
+        <li><a href="equipe.html" class="nav-link"><i class="fas fa-users"></i> Équipe</a></li>
+        <li><a href="certifications.html" class="nav-link"><i class="fas fa-certificate"></i> Certifications</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta"><i class="fas fa-envelope"></i> Devis gratuit</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay"></div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container page-header-content">
+      <h1>Nos Réalisations</h1>
+      <p>Galerie photos et vidéos de nos chantiers en Moselle</p>
+      <nav class="breadcrumb" aria-label="Fil d'ariane">
+        <a href="index.html">Accueil</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Réalisations</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ══════════ RÉALISATIONS ══════════ -->
+  <main>
+    <section style="padding:80px 0;">
+      <div class="container">
+
+        <!-- Filtres principaux -->
+        <div class="main-filter-bar" role="group" aria-label="Filtrer par type de média">
+          <button class="main-filter-btn active" data-filter="photos" aria-pressed="true">
+            <i class="fas fa-camera" aria-hidden="true"></i> PHOTOS
+          </button>
+          <button class="main-filter-btn" data-filter="videos" aria-pressed="false">
+            <i class="fas fa-video" aria-hidden="true"></i> VIDÉOS
+          </button>
+        </div>
+
+        <!-- Filtres secondaires (photos seulement) -->
+        <div class="filter-bar photos-section" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="plafonds">Plafonds</button>
+          <button class="filter-btn" data-filter="enduits-deco">Enduits &amp; Décoration</button>
+          <button class="filter-btn" data-filter="renovation">Rénovation complète</button>
+        </div>
+
+        <!-- ── SECTION PHOTOS ── -->
+        <div class="photos-section">
+
+          <!-- ==================== CATÉGORIE : PLAFONDS ==================== -->
+          <div class="portfolio-category" data-category="plafonds" aria-labelledby="cat-plafonds">
+            <h2 class="portfolio-category-title" id="cat-plafonds">
+              <i class="fas fa-layer-group" aria-hidden="true"></i> Plafonds
+            </h2>
+            <div class="portfolio-subcategory">
+              <h3 class="portfolio-subcategory-title">
+                <i class="fas fa-circle" aria-hidden="true"></i> Faux plafonds & plafonds suspendus
+              </h3>
+
+              <!-- Carrousel Plafonds 1 : photos 1-5 -->
+              <div class="carrousel" id="carrousel-plafond-1" aria-label="Galerie plafonds série 1">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (1).jpg" alt="Plafond suspendu moderne – chantier 1" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (2).jpg" alt="Plafond suspendu avec éclairage – chantier 2" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (3).jpg" alt="Plafond design spots encastrés" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (4).jpg" alt="Plafond décoratif en plaques" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (5).jpg" alt="Plafond suspendu finition haute" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Plafonds 2 : photos 6-8 -->
+              <div class="carrousel" id="carrousel-plafond-2" aria-label="Galerie plafonds série 2">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (6).jpg" alt="Plafond suspendu – ambiance lumineuse" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (7).jpg" alt="Plafond avec moulures intégrées" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (8).jpg" alt="Plafond suspendu design industriel" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Plafonds 3 : photos 9-14 -->
+              <div class="carrousel" id="carrousel-plafond-3" aria-label="Galerie plafonds série 3">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (9).jpg" alt="Plafond tendu effet satiné" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (10).jpg" alt="Plafond modulaire avec spots" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (11).jpg" alt="Plafond suspendu finition bois" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (12).jpg" alt="Plafond avec éclairage indirect" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (13).jpg" alt="Plafond design sur mesure" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (14).jpg" alt="Plafond blanc laqué haut de gamme" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Plafonds 4 : photos 15-17 -->
+              <div class="carrousel" id="carrousel-plafond-4" aria-label="Galerie plafonds série 4">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (15).jpg" alt="Plafond avec structure en creux" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (16).jpg" alt="Plafond moderne à double hauteur" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/plafond/plafond (17).jpg" alt="Plafond intégration climatisation" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ==================== CATÉGORIE : ENDUITS & DÉCORATION ==================== -->
+          <div class="portfolio-category" data-category="enduits-deco" aria-labelledby="cat-enduits">
+            <h2 class="portfolio-category-title" id="cat-enduits">
+              <i class="fas fa-paint-roller" aria-hidden="true"></i> Enduits &amp; Décoration
+            </h2>
+
+            <!-- SOUS-CATÉGORIE : Enduits de finition (2 carrousels) -->
+            <div class="portfolio-subcategory">
+              <h3 class="portfolio-subcategory-title">
+                <i class="fas fa-circle" aria-hidden="true"></i> Enduits de finition
+              </h3>
+
+              <!-- Carrousel Enduit 1 : (1), (5), (6), (7), (8) -->
+              <div class="carrousel" id="carrousel-enduit-1" aria-label="Galerie enduits série 1">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (1).jpg" alt="Enduit de finition lisse – salon" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (5).jpg" alt="Enduit finition parfaite – chambre" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (6).jpg" alt="Enduit décoratif aspect velours" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (7).jpg" alt="Enduit taloché effet minéral" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (8).jpg" alt="Enduit lissé haut de gamme" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Enduit 2 : (2), (3), (9), (10) -->
+              <div class="carrousel" id="carrousel-enduit-2" aria-label="Galerie enduits série 2">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (2).jpg" alt="Enduit projeté – finition rustique" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (3).jpg" alt="Enduit gratté contemporain" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (9).jpg" alt="Enduit décoratif à la chaux" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/enduit/enduit (10).jpg" alt="Enduit lisse effet marbré" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <!-- SOUS-CATÉGORIE : Décorations & effets matière (3 carrousels) -->
+            <div class="portfolio-subcategory" style="margin-top:48px;">
+              <h3 class="portfolio-subcategory-title">
+                <i class="fas fa-circle" aria-hidden="true"></i> Décorations &amp; effets matière
+              </h3>
+
+              <!-- Carrousel Déco 1 : déco (1), déco (8), déco (9) -->
+              <div class="carrousel" id="carrousel-deco-1" aria-label="Galerie décorations série 1">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (1).jpg" alt="Décoration effet béton ciré" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (8).jpg" alt="Mur décoratif aspect cuir" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (9).jpg" alt="Décoration intérieure effet métal brossé" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Déco 2 : déco (2), déco (3), déco (4) -->
+              <div class="carrousel" id="carrousel-deco-2" aria-label="Galerie décorations série 2">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (2).jpg" alt="Déco murale reliefs géométriques" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (3).jpg" alt="Effet matière pierre naturelle" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (4).jpg" alt="Décoration avec stuc vénitien" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+
+              <!-- Carrousel Déco 3 : déco (5), déco (6), déco (7) -->
+              <div class="carrousel" id="carrousel-deco-3" aria-label="Galerie décorations série 3">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (5).jpg" alt="Décoration avec motifs organiques" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (6).jpg" alt="Effet matière texturé design" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/décoration/déco (7).jpg" alt="Décoration contemporaine pigmentée" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== CATÉGORIE : RÉNOVATION COMPLÈTE ==================== -->
+          <div class="portfolio-category" data-category="renovation" aria-labelledby="cat-renov">
+            <h2 class="portfolio-category-title" id="cat-renov">
+              <i class="fas fa-home" aria-hidden="true"></i> Rénovation Complète
+            </h2>
+            <div class="portfolio-subcategory">
+              <h3 class="portfolio-subcategory-title">
+                <i class="fas fa-circle" aria-hidden="true"></i> Avant / Après &amp; chantiers complets
+              </h3>
+
+              <!-- Carrousel Rénovation : renovation (1), (2), (3) -->
+              <div class="carrousel" id="carrousel-renov-1" aria-label="Galerie rénovation complète">
+                <div class="carrousel-container">
+                  <div class="carrousel-track">
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/renovation/renovation (1).jpg" alt="Rénovation complète – salon avant/après" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/renovation/renovation (2).jpg" alt="Rénovation complète – chambre principale" loading="lazy" width="1200" height="550"></div>
+                    <div class="carrousel-item"><img class="carrousel-item-img" src="assets/images/photo/renovation/renovation (3).jpg" alt="Rénovation complète – cuisine ouverte" loading="lazy" width="1200" height="550"></div>
+                  </div>
+                </div>
+                <button class="btn-carrousel-prev" aria-label="Image précédente">&#8249;</button>
+                <button class="btn-carrousel-next" aria-label="Image suivante">&#8250;</button>
+                <div class="carrousel-dots" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- end .photos-section -->
+
+        <!-- ── SECTION VIDÉOS (inchangée) ── -->
+        <div class="videos-section hidden" aria-label="Galerie vidéos">
+          <h2 class="section-title" style="margin-bottom:40px;">Nos Vidéos de Chantier</h2>
+          <div class="video-grid">
+            <div class="video-item animate-on-scroll">
+              <video controls preload="none" poster="assets/images/photo/enduit/enduit (1).jpg" aria-label="Vidéo enduit 1">
+                <source src="assets/videos/enduit1.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-paint-roller"></i> Enduit de finition – Chantier 1</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-2">
+              <video controls preload="none" poster="assets/images/photo/enduit/enduit (2).jpg" aria-label="Vidéo enduit 2">
+                <source src="assets/videos/enduit2.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-paint-roller"></i> Enduit projeté – Chantier 2</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-3">
+              <video controls preload="none" poster="assets/images/photo/enduit/enduit (3).jpg" aria-label="Vidéo enduit 3">
+                <source src="assets/videos/enduit3.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-paint-roller"></i> Enduit gratté – Chantier 3</div>
+            </div>
+            <div class="video-item animate-on-scroll">
+              <video controls preload="none" poster="assets/images/photo/decoration/déco (1).jpg" aria-label="Vidéo décoration">
+                <source src="assets/videos/deco1.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-magic"></i> Décoration intérieure</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-2">
+              <video controls preload="none" poster="assets/images/photo/plafond/plafond (1).jpg" aria-label="Vidéo plafond 1">
+                <source src="assets/videos/plafond1.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-layer-group"></i> Plafond suspendu – Chantier 1</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-3">
+              <video controls preload="none" poster="assets/images/photo/plafond/plafond (2).jpg" aria-label="Vidéo plafond 2">
+                <source src="assets/videos/plafond2.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-layer-group"></i> Plafond décoratif – Chantier 2</div>
+            </div>
+            <div class="video-item animate-on-scroll">
+              <video controls preload="none" poster="assets/images/photo/plafond/plafond (3).jpg" aria-label="Vidéo plafond 3">
+                <source src="assets/videos/plafond3.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-layer-group"></i> Plafond avec spots – Chantier 3</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-2">
+              <video controls preload="none" poster="assets/images/photo/renovation/renovation (1).jpg" aria-label="Vidéo rénovation 1">
+                <source src="assets/videos/renovation1.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-home"></i> Rénovation complète – Chantier 1</div>
+            </div>
+            <div class="video-item animate-on-scroll stagger-3">
+              <video controls preload="none" poster="assets/images/photo/renovation/renovation (2).jpg" aria-label="Vidéo rénovation 2">
+                <source src="assets/videos/renovation2.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+              <div class="video-caption"><i class="fas fa-home"></i> Rénovation complète – Chantier 2</div>
+            </div>
+          </div>
+        </div><!-- end .videos-section -->
+
+      </div>
+    </section>
+  </main>
+
+  <!-- MODALE IMAGE -->
+  <div class="modal" id="modal-image" role="dialog" aria-label="Visualisation image en grand" aria-modal="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Fermer la modale"><i class="fas fa-times"></i></button>
+      <img class="modal-img" src="" alt="">
+    </div>
+    <button class="modal-nav-btn" id="modal-prev" aria-label="Image précédente"><i class="fas fa-chevron-left"></i></button>
+    <button class="modal-nav-btn" id="modal-next" aria-label="Image suivante"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mini-footer">
+    <div class="container">
+      <p>&copy; 2024 BATICONFORT SARL – 15 rue Saint-Louis, 57600 Morsbach <span class="footer-separator">|</span> <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Retour en haut"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

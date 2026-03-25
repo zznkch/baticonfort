@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BATICONFORT</title>
+  <meta name="description" content="BATICONFORT est certifié RGE et Qualibat. Découvrez nos garanties de qualité, notre assurance décennale et nos engagements éco-responsables pour tous vos travaux de rénovation en Moselle.">
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* ---------- RESPONSIVE TEXT CONTAINMENT FOR RGE CARD ---------- */
+    .rge-card {
+      max-width: 100%;
+      overflow-x: hidden;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    .rge-card .rge-content {
+      max-width: 100%;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+    .rge-avantages {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .rge-avantage {
+      flex: 0 0 auto;
+      max-width: 100%;
+      white-space: normal;
+      word-break: break-word;
+    }
+    .rge-domaines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+    }
+    .rge-domaine-tag {
+      white-space: normal;
+      word-break: keep-all;
+      display: inline-block;
+      max-width: 100%;
+    }
+    /* Responsive flex direction for the RGE card (logo + content) */
+    @media (max-width: 768px) {
+      .rge-card {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+      }
+      .rge-logo {
+        margin-bottom: 1.5rem;
+        margin-right: 0;
+        flex-shrink: 0;
+      }
+      .rge-avantages {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+      .rge-avantage {
+        width: 100%;
+      }
+      .rge-domaines {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+    }
+    /* Additional safety for very narrow devices (<= 480px) */
+    @media (max-width: 480px) {
+      .rge-card {
+        padding: 1.25rem;
+      }
+      .rge-content h2 {
+        word-break: break-word;
+      }
+      .rge-domaine-tag {
+        white-space: normal;
+        word-break: break-word;
+      }
+    }
+
+    /* ---------- RESPONSIVE GRILLE DES ENGAGEMENTS QUALITÉ ---------- */
+    /* Force les cartes Engagement à s'empiler verticalement sur mobile et tablette */
+    @media (max-width: 768px) {
+      .engagement-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1.75rem !important;
+        grid-template-columns: none !important; /* annule toute grille existante */
+      }
+      .engagement-card {
+        width: 100% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+    }
+
+    /* (Bonus) Adaptation de la grille des garanties pour une meilleure lecture sur mobile */
+    @media (max-width: 768px) {
+      .guarantees-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 1.75rem !important;
+        grid-template-columns: none !important;
+      }
+      .guarantee-card {
+        width: 100% !important;
+      }
+    }
+
+    /* Sécurité anti-débordement global */
+    .container {
+      overflow-x: hidden;
+      width: 100%;
+    }
+    .engagement-card, .guarantee-card {
+      box-sizing: border-box;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Navigation principale">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.jpg" alt="Logo BATICONFORT" width="60" height="60" loading="eager" onerror="this.style.display='none'">
+      </a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Accueil</a></li>
+        <li><a href="services.html" class="nav-link"><i class="fas fa-tools"></i> Services</a></li>
+        <li><a href="realisations.html" class="nav-link"><i class="fas fa-images"></i> Réalisations</a></li>
+        <li><a href="equipe.html" class="nav-link"><i class="fas fa-users"></i> Équipe</a></li>
+        <li><a href="certifications.html" class="nav-link active"><i class="fas fa-certificate"></i> Certifications</a></li>
+        <li><a href="contact.html" class="nav-link nav-cta"><i class="fas fa-envelope"></i> Devis gratuit</a></li>
+      </ul>
+    </div>
+    <div class="nav-overlay"></div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container page-header-content">
+      <h1>Nos Certifications</h1>
+      <p>Garanties de qualité et gage de professionnalisme</p>
+      <nav class="breadcrumb" aria-label="Fil d'ariane">
+        <a href="index.html">Accueil</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Certifications</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section style="padding:100px 0;">
+      <div class="container">
+
+        <!-- RGE CARD - TEXT FULLY RESPONSIVE & CONTAINED -->
+        <div class="rge-card animate-on-scroll" aria-label="Certification RGE">
+          <div class="rge-logo">
+            <i class="fas fa-leaf" aria-hidden="true"></i>
+            <div class="rge-badge">RGE</div>
+          </div>
+          <div class="rge-content">
+            <h2>Reconnu Garant de l'Environnement</h2>
+            <p>La certification RGE (Reconnu Garant de l'Environnement) est une qualification officielle, délivrée par l'État, qui atteste de notre compétence dans la réalisation de travaux de rénovation énergétique. Elle vous permet de bénéficier des aides financières de l'État pour vos projets d'isolation.</p>
+            <p>En choisissant BATICONFORT pour vos travaux d'isolation, vous êtes éligible à MaPrimeRénov', aux Certificats d'Économies d'Énergie (CEE) et à l'éco-prêt à taux zéro.</p>
+
+            <div class="rge-avantages" aria-label="Avantages RGE">
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> Éligible MaPrimeRénov'</div>
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> Certificats d'Économies d'Énergie</div>
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> Éco-prêt à taux zéro</div>
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> TVA réduite à 5,5%</div>
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> Qualification vérifiée annuellement</div>
+              <div class="rge-avantage"><i class="fas fa-check-circle"></i> Engagement environnemental</div>
+            </div>
+
+            <div>
+              <p style="font-size:0.88rem;font-weight:700;color:#1a5c2a;margin-bottom:12px;font-family:'Montserrat',sans-serif;text-transform:uppercase;letter-spacing:0.5px;">Domaines d'intervention RGE :</p>
+              <div class="rge-domaines">
+                <span class="rge-domaine-tag">Isolation thermique</span>
+                <span class="rge-domaine-tag">ITI – Isolation par l'intérieur</span>
+                <span class="rge-domaine-tag">Isolation des combles</span>
+                <span class="rge-domaine-tag">Isolation des planchers bas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Autres garanties -->
+        <div class="section-header" style="margin-bottom:40px;">
+          <h2 class="section-title">Nos Autres Garanties</h2>
+          <p class="section-subtitle">Des engagements solides pour votre tranquillité d'esprit</p>
+        </div>
+
+        <div class="guarantees-grid">
+          <div class="guarantee-card animate-on-scroll">
+            <div class="guarantee-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Assurance Décennale</h3>
+            <p>Nous disposons d'une assurance responsabilité civile décennale d'un montant de 10 000 €, couvrant tous nos travaux pendant 10 ans après leur réalisation. Votre investissement est protégé dans la durée.</p>
+          </div>
+
+          <div class="guarantee-card animate-on-scroll stagger-2">
+            <div class="guarantee-icon"><i class="fas fa-building"></i></div>
+            <h3>SARL – Structure Solide</h3>
+            <p>Créée en 2023, BATICONFORT est une Société à Responsabilité Limitée au capital de 2 000 €. Cette forme juridique garantit la pérennité de l'entreprise et une gestion professionnelle et transparente.</p>
+          </div>
+
+          <div class="guarantee-card animate-on-scroll stagger-3">
+            <div class="guarantee-icon"><i class="fas fa-star"></i></div>
+            <h3>Qualibat</h3>
+            <p>La certification Qualibat atteste de notre qualification professionnelle dans le domaine de la plâtrerie et de l'isolation. Un gage de sérieux reconnu par les professionnels du bâtiment et les assureurs.</p>
+          </div>
+        </div>
+
+        <!-- Engagements qualité -->
+        <div class="section-header" style="margin-top:20px;margin-bottom:40px;">
+          <h2 class="section-title">Engagements Qualité</h2>
+          <p class="section-subtitle">Notre promesse à chaque client, sur chaque chantier</p>
+        </div>
+
+        <div class="engagement-grid">
+          <div class="engagement-card animate-on-scroll">
+            <i class="fas fa-clock"></i>
+            <h4>Respect des délais</h4>
+            <p>Nous planifions rigoureusement chaque chantier pour tenir les dates annoncées.</p>
+          </div>
+          <div class="engagement-card animate-on-scroll stagger-2">
+            <i class="fas fa-file-invoice"></i>
+            <h4>Devis transparent</h4>
+            <p>Pas de mauvaises surprises. Chaque poste est détaillé avant le début des travaux.</p>
+          </div>
+          <div class="engagement-card animate-on-scroll stagger-3">
+            <i class="fas fa-thumbs-up"></i>
+            <h4>Satisfaction client</h4>
+            <p>Votre validation finale est obligatoire. Nous corrigeons tout ce qui ne vous convient pas.</p>
+          </div>
+          <div class="engagement-card animate-on-scroll stagger-4">
+            <i class="fas fa-recycle"></i>
+            <h4>Éco-responsable</h4>
+            <p>Tri des déchets de chantier, matériaux durables et techniques respectueuses de l'environnement.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Informations légales -->
+  <section style="background:var(--light-bg);padding:60px 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:32px;">
+        <h2 class="section-title" style="font-size:1.6rem;">Informations légales</h2>
+      </div>
+      <div class="legal-info-grid">
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-id-card"></i></div>
+            <div>
+              <div class="legal-title">SIREN</div>
+              <div class="legal-value">977 712 231</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-barcode"></i></div>
+            <div>
+              <div class="legal-title">SIRET</div>
+              <div class="legal-value">977 712 231 00025</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-euro-sign"></i></div>
+            <div>
+              <div class="legal-title">TVA Intracommunautaire</div>
+              <div class="legal-value">FR71 977 712 231</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-building"></i></div>
+            <div>
+              <div class="legal-title">Forme juridique</div>
+              <div class="legal-value">SARL – Capital 2 000 €</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-shield-alt"></i></div>
+            <div>
+              <div class="legal-title">Assurance décennale</div>
+              <div class="legal-value">10 000 € – 10 ans</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="legal-title">Siège social</div>
+              <div class="legal-value">15 rue Saint-Louis, 57600 Morsbach</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-user-tie"></i></div>
+            <div>
+              <div class="legal-title">Gérant</div>
+              <div class="legal-value">Abdelouhad BENTALIB</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-leaf"></i></div>
+            <div>
+              <div class="legal-title">Certifications</div>
+              <div class="legal-value">RGE, Qualibat</div>
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-icon"><i class="fas fa-gavel"></i></div>
+            <div>
+              <div class="legal-title">Mentions légales</div>
+              <div class="legal-value"><a href="mentions-legales.html" style="color:var(--secondary);">Consulter nos mentions légales</a></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Des garanties solides pour vos projets</h2>
+      <p>Bénéficiez de l'expertise d'un artisan certifié RGE. Devis gratuit, réponse rapide.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-outline"><i class="fas fa-file-alt"></i> Demander un devis</a>
+        <a href="tel:0771614657" class="btn btn-light"><i class="fas fa-phone"></i> 07 71 61 46 57</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mini-footer">
+    <div class="container">
+      <p>&copy; 2024 BATICONFORT SARL – 15 rue Saint-Louis, 57600 Morsbach <span class="footer-separator">|</span> <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Retour en haut"><i class="fas fa-chevron-up"></i></button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
